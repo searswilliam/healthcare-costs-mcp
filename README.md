@@ -13,7 +13,7 @@
 | **Endpoint** | `https://searswilliam.com/mcp` |
 | **Transport** | Streamable HTTP (JSON-RPC 2.0 over POST) |
 | **Authentication** | None. Public, no API key. |
-| **Version** | 2.0.0 (13 tools, all read-only) |
+| **Version** | 2.1.0 (13 tools, all read-only) |
 | **Registry name** | `com.searswilliam/healthcare-costs` |
 | **Website** | [searswilliam.com](https://searswilliam.com/) |
 

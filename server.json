@@ -3,7 +3,7 @@
   "name": "com.searswilliam/healthcare-costs",
   "title": "Sears William: U.S. Healthcare Costs",
   "description": "Read-only U.S. healthcare costs: drug and hospital prices, Medicare, plan networks, denial rates.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "websiteUrl": "https://searswilliam.com/",
   "icons": [
     {
