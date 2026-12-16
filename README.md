@@ -1,4 +1,6 @@
 # Sears William: U.S. Healthcare Costs (MCP server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-searswilliam-healthcare-costs-mcp-a8122d00/badge.svg)](https://www.tensorblock.co/mcp/servers/github-searswilliam-healthcare-costs-mcp-a8122d00)
+
 
 **Free, read-only MCP access to published U.S. healthcare cost data: drug prices, Medicare costs, hospital profiles and prices, 2027 Marketplace networks, Medicare Advantage denial rates and more, each answer with its source and a link to the full page.**
 
