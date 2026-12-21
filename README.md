@@ -13,7 +13,7 @@
 | **Endpoint** | `https://searswilliam.com/mcp` |
 | **Transport** | Streamable HTTP (JSON-RPC 2.0 over POST) |
 | **Authentication** | None. Public, no API key. |
-| **Version** | 2.1.0 (13 tools, all read-only) |
+| **Version** | 2.2.0 (20 tools and 6 prompts, all read-only) |
 | **Registry name** | `com.searswilliam/healthcare-costs` |
 | **Website** | [searswilliam.com](https://searswilliam.com/) |
 
@@ -78,7 +78,7 @@ curl -X POST https://searswilliam.com/mcp \
 
 ## Tools
 
-All 13 tools are read-only. Answers return figures exactly as published on searswilliam.com, with the source, data date and a link to the full page.
+All 20 tools are read-only. Answers return figures exactly as published on searswilliam.com, with the source, data date and a link to the full page.
 
 | Tool | What it returns |
 |---|---|
@@ -95,6 +95,27 @@ All 13 tools are read-only. Answers return figures exactly as published on sears
 | `lookup_hospital_marketplace_plans` | Which 2027 HealthCare.gov Marketplace plans list a hospital in their network, in the 29 HealthCare.gov states, with optional plan, insurer and metal-level filters. |
 | `lookup_ai_answer_check` | The monthly AI Answer Check of how well Grok and Gemini answer 25 common U.S. health-cost questions: scores, each question, the correct answer from official sources, and each engine's grade. |
 | `search_site` | Full-text search across every searswilliam.com page. Returns ranked passages with their URLs: retrieved text, not a generated answer. |
+| `lookup_marketplace_plans_by_zip` | 2027 HealthCare.gov Marketplace plans for a ZIP code, household ages and yearly income, with the monthly price after the estimated premium tax credit, the full premium, deductible and out-of-pocket maximum. |
+| `lookup_hospital_overview` | One combined answer for a U.S. hospital: CMS star rating, free-care income limit, monthly price-file status, price-transparency fines, list price compared with what Medicare paid, and 2027 Marketplace plan networks. |
+| `lookup_adverse_reactions` | FDA adverse-event report counts for a medication (openFDA): total reports, serious reports, reports listing death, and the most-reported reactions. |
+| `check_surprise_bill` | Whether the federal No Surprises Act likely protects a bill, including emergency care, an out-of-network provider at an in-network facility, and ambulance bills, and what to do next. |
+| `lookup_denial_appeal_help` | Appeal deadlines and steps by plan type, the deadline date counted from the denial notice, and what to do for common denial reasons. |
+| `lookup_insurer_complaint_contact` | The office that handles a complaint about a health plan: the state insurance department and, by coverage type, the Department of Labor or Medicare. |
+| `analyze_medical_bill` | Checks bill charges line by line against 2026 CMS Medicare rates, and flags high markups, possible duplicates and unbundling. |
+
+
+## Prompts
+
+Version 2.2.0 adds 6 ready-made prompts:
+
+| Prompt | What it starts |
+|---|---|
+| `drug_cost` | Compare published prices for a medication, recent price changes and reported side effects. |
+| `check_hospital_bill` | Check bill charges against Medicare rates, compare the hospital's list prices with Medicare, and check surprise-bill protection. |
+| `compare_marketplace_plans` | 2027 ACA plans for a ZIP, ages and income, with prices after the tax credit and estimated yearly cost. |
+| `check_hospital` | One hospital answer: stars, free-care limit, price file, bill markup and 2027 plan networks. |
+| `appeal_denial` | Appeal deadline for the plan type, what to do for the denial reason, and who to complain to. |
+| `surprise_bill` | Check No Surprises Act protection and the next steps. |
 
 ## Example questions
 
